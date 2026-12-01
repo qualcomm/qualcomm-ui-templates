@@ -14,4 +14,5 @@ export default {
     },
   ],
   pageDirectory: "routes",
+  routingStrategy: "react-router-directory-groups",
 } satisfies QuiDocsConfig

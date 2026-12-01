@@ -8,6 +8,7 @@ export const routes: Promise<RouteConfigEntry[]> = remixRoutesOptionAdapter(
     return hybridRoutes("routes", defineRoutes, {
       appDir: "src",
       ignoredRouteFiles: ["**/*components/**/*", "**/*demos/**/*"],
+      routingStrategy: "react-router-directory-groups",
     })
   },
 )
